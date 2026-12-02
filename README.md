@@ -136,3 +136,65 @@ Pattern file: [DP on Grids](week2/dp_on_grids_intro.md)
 | #   | Problem                                                     | Ref | Level | Status                         |
 | --- | ----------------------------------------------------------- | --- | ----- | ------------------------------ |
 | 1   | [Unique Paths](https://leetcode.com/problems/unique-paths/) | #62 | Med   | [Notes](week2/unique_paths.md) |
+
+## Pattern 13: Fast and Slow Pointers
+
+Tortoise and hare: one pointer moves 1 step, the other 2. Detects cycles and finds the middle.
+
+Pattern file: [Fast and Slow Pointers](patterns/13-fast-slow-pointers.md)
+
+| # | Problem                                                                               | Ref  | Level | Status                                      |
+| - | ------------------------------------------------------------------------------------- | ---- | ----- | ------------------------------------------- |
+| 1 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)                 | #141 | Easy  | [Notes](week3/linked_list_cycle.md)         |
+| 2 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)           | #142 | Med   | [Notes](week3/linked_list_cycle_ii.md)      |
+| 3 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | #876 | Easy  | [Notes](week3/middle_of_the_linked_list.md) |
+| 4 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/)       | #234 | Easy  | [Notes](week3/palindrome_linked_list.md)    |
+| 5 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | #287 | Med   | [Notes](week2/find_duplicate_number.md)     |
+
+## Pattern 14: In-place Reversal
+
+The prev, curr, next pointer dance. Foundation for many linked list problems.
+
+Pattern file: [In-place Reversal](patterns/14-in-place-reversal.md)
+
+| # | Problem                                                                             | Ref  | Level | Status                                     |
+| - | ----------------------------------------------------------------------------------- | ---- | ----- | ------------------------------------------ |
+| 1 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)           | #206 | Easy  | [Notes](week3/reverse_linked_list.md)      |
+| 2 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | #25  | Hard  | [Notes](week3/reverse_nodes_in_k_group.md) |
+
+## Pattern 15: Merge, Dummy Node, Two Pointers
+
+A dummy node removes edge cases. Two pointers work for gaps and intersections.
+
+Pattern file: [Merge, Dummy Node, Two Pointers](patterns/15-merge-dummy-node-two-pointers.md)
+
+| # | Problem                                                                                             | Ref  | Level | Status                                             |
+| - | --------------------------------------------------------------------------------------------------- | ---- | ----- | -------------------------------------------------- |
+| 1 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                     | #21  | Easy  | [Notes](week3/merge_two_sorted_lists.md)           |
+| 2 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | #19  | Med   | [Notes](week3/remove_nth_node_from_end_of_list.md) |
+| 3 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | #160 | Easy  | [Notes](week3/intersection_of_two_linked_lists.md) |
+| 4 | [Flattening a Linked List](https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1)       | GFG  | Med   | [Notes](week3/flattening_a_linked_list.md)         |
+
+## Pattern 16: Advanced Linked List Operations
+
+Carry digits, copy with random pointers, rotate, and design an LRU cache.
+
+Pattern file: [Advanced Linked List Operations](patterns/16-advanced-linked-list-operations.md)
+
+| # | Problem                                                                                       | Ref  | Level | Status                                          |
+| - | --------------------------------------------------------------------------------------------- | ---- | ----- | ----------------------------------------------- |
+| 1 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)                             | #2   | Med   | [Notes](week3/add_two_numbers.md)               |
+| 2 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/)   | #237 | Med   | [Notes](week3/delete_node_in_a_linked_list.md)  |
+| 3 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | #138 | Med   | [Notes](week3/copy_list_with_random_pointer.md) |
+| 4 | [Rotate List](https://leetcode.com/problems/rotate-list/)                                     | #61  | Med   | [Notes](week3/rotate_list.md)                   |
+| 5 | [LRU Cache](https://leetcode.com/problems/lru-cache/)                                         | #146 | Med   | [Notes](week3/lru_cache.md)                     |
+
+## Pattern 17: Linked List + Array Cherry-picks
+
+Reorder List combines the middle, reversal and merge.
+
+Pattern file: [Linked List + Array Cherry-picks](patterns/17-linked-list-cherry-picks.md)
+
+| # | Problem                                                     | Ref  | Level | Status                         |
+| - | ----------------------------------------------------------- | ---- | ----- | ------------------------------ |
+| 1 | [Reorder List](https://leetcode.com/problems/reorder-list/) | #143 | Med   | [Notes](week3/reorder_list.md) |
