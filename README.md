@@ -81,26 +81,25 @@ Row/column markers, layer rotation, spiral walk, binary search on a matrix.
 
 Pattern file: [Matrix Traversal](patterns/08-matrix-traversal.md)
 
-| #   | Problem                                                                 | Ref  | Level | Status                                         |
-| --- | ----------------------------------------------------------------------- | ---- | ----- | ---------------------------------------------- |
-| 1   | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)   | #73  | Med   | [Notes](week2/set_matrix_zeroes.md)            |
-| 2   | [Rotate Image](https://leetcode.com/problems/rotate-image/)             | #48  | Med   | [Notes](week2/rotate_image.md)                 |
-| 3   | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)           | #54  | Med   | [Notes](week2/spiral_matrix.md)                |
-| 4   | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | #74  | Med   | [Notes](week2/search_a_2d_matrix.md)           |
-| 5   | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)    | #118 | Med   | [Notes](week2/pascals_triangle_v2.md)          |
-| 6   | [Set Mismatch](https://leetcode.com/problems/set-mismatch/)             | #645 | Easy  | [Notes](week2/repeating_and_missing_number.md) |
-| 7   | [Unique Paths](https://leetcode.com/problems/unique-paths/)             | #62  | Med   | New                                            |
+| #   | Problem                                                                 | Ref  | Level | Status                                |
+| --- | ----------------------------------------------------------------------- | ---- | ----- | ------------------------------------- |
+| 1   | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)   | #73  | Med   | [Notes](week2/set_matrix_zeroes.md)   |
+| 2   | [Rotate Image](https://leetcode.com/problems/rotate-image/)             | #48  | Med   | [Notes](week2/rotate_image.md)        |
+| 3   | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)           | #54  | Med   | [Notes](week2/spiral_matrix.md)       |
+| 4   | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | #74  | Med   | [Notes](week2/search_a_2d_matrix.md)  |
+| 5   | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)    | #118 | Med   | [Notes](week2/pascals_triangle_v2.md) |
+| 6   | [Set Mismatch](https://leetcode.com/problems/set-mismatch/)             | #645 | Easy  | [Notes](week2/set_mismatch.md)        |
 
 ## Pattern 9: Merge Sort Counting
 
 Count inversions or reverse pairs during the merge step. O(n log n).
 
-Pattern file: [Merge Sort Counting](patterns/09-merge-sort-counting.md)
+Pattern file: [Merge Sort Counting](week2/merge_sort.md)
 
-| #   | Problem                                                                                    | Ref  | Level | Status |
-| --- | ------------------------------------------------------------------------------------------ | ---- | ----- | ------ |
-| 1   | [Inversion of Array](https://www.naukri.com/code360/problems/number-of-inversions_6840276) | CN   | Hard  | New    |
-| 2   | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/)                              | #493 | Hard  | New    |
+| #   | Problem                                                                                    | Ref  | Level | Status                             |
+| --- | ------------------------------------------------------------------------------------------ | ---- | ----- | ---------------------------------- |
+| 1   | [Inversion of Array](https://www.naukri.com/code360/problems/number-of-inversions_6840276) | CN   | Hard  | [Notes](week2/count_inversions.md) |
+| 2   | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/)                              | #493 | Hard  | [Notes](week2/reverse_pairs.md)    |
 
 ## Pattern 10: Interval Merge + Prefix Products
 
@@ -110,9 +109,9 @@ Pattern file: [Interval Merge + Prefix Products](patterns/10-interval-merge-pref
 
 | #   | Problem                                                                                                 | Ref  | Level | Status                                         |
 | --- | ------------------------------------------------------------------------------------------------------- | ---- | ----- | ---------------------------------------------- |
-| 1   | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)                                       | #56  | Med   | New                                            |
-| 2   | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)                                 | #88  | Med   | New                                            |
-| 3   | [Find Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)                       | #287 | Med   | New                                            |
+| 1   | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)                                       | #56  | Med   | [Notes](week2/merge_intervals.md)              |
+| 2   | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)                                 | #88  | Med   | [Notes](week2/merge_sorted_array.md)           |
+| 3   | [Find Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)                       | #287 | Med   | [Notes](week2/find_duplicate_number.md)        |
 | 4   | [Repeat and Missing Number](https://www.interviewbit.com/old/problems/repeat-and-missing-number-array/) | IB   | Hard  | [Notes](week2/repeating_and_missing_number.md) |
 | 5   | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)             | #238 | Med   | New                                            |
 
@@ -122,8 +121,18 @@ Jump Game and Gas Station: two must-know greedy patterns.
 
 Pattern file: [Greedy on Arrays](patterns/11-greedy-on-arrays.md)
 
-| #   | Problem                                                     | Ref  | Level | Status |
-| --- | ----------------------------------------------------------- | ---- | ----- | ------ |
-| 1   | [Jump Game](https://leetcode.com/problems/jump-game/)       | #55  | Med   | New    |
-| 2   | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | #45  | Med   | New    |
-| 3   | [Gas Station](https://leetcode.com/problems/gas-station/)   | #134 | Med   | New    |
+| #   | Problem                                                     | Ref  | Level | Status                        |
+| --- | ----------------------------------------------------------- | ---- | ----- | ----------------------------- |
+| 1   | [Jump Game](https://leetcode.com/problems/jump-game/)       | #55  | Med   | [Notes](week2/jump_game.md)   |
+| 2   | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | #45  | Med   | [Notes](week2/jump_game_2.md) |
+| 3   | [Gas Station](https://leetcode.com/problems/gas-station/)   | #134 | Med   | New                           |
+
+## Pattern 12: DP on Grids
+
+Recursion, memoization, tabulation and space optimization on a 2D grid.
+
+Pattern file: [DP on Grids](week2/dp_on_grids_intro.md)
+
+| #   | Problem                                                     | Ref | Level | Status                         |
+| --- | ----------------------------------------------------------- | --- | ----- | ------------------------------ |
+| 1   | [Unique Paths](https://leetcode.com/problems/unique-paths/) | #62 | Med   | [Notes](week2/unique_paths.md) |
